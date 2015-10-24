@@ -1,7 +1,7 @@
-- Introduction
+* Introduction
   * Welcome to DataHub
 
-- Checklists
+* Checklists
   * Scoping
   * Metabasing
   * QA
