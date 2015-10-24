@@ -1,4 +1,4 @@
-* Introduction
+Introduction
 * Checklists
   * Scoping
   * Metabasing
