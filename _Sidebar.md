@@ -1,5 +1,6 @@
 Introduction
-* Checklists
-  * Scoping
-  * Metabasing
-  * QA
+Guides
+Checklists
+* Scoping
+* Metabasing
+* QA
