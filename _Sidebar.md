@@ -1,6 +1,6 @@
 - [[Introduction|Introduction]]
-- Guides
-- Checklists
+- [[Guides|User Guides]]
+- [[Checklists|Checklists]]
  * Scoping
  * Metabasing
  * QA
