@@ -4,7 +4,7 @@
 - [ ] third thing to check
 
 ## Metabasing Checklist
-Location | Section | Thing to Check | Looking For | If Error
+Location | Section | Check | Looking For | If Error
 :---: | ----- | ----- | ----- | ----- |
 API | `/meta`| How many rows are there? | Does it match with expected number of rows from the web app? | Make a comment on the DataHub ticket and send back to parsing
 
