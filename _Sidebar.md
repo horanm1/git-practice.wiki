@@ -1,4 +1,3 @@
-Welcome
 - [[Introduction|Introduction]]
 - [[Guides|User Guides]]
 - [[Checklists|Checklists]]
