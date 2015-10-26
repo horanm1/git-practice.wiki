@@ -4,9 +4,9 @@
 - [ ] third thing to check
 
 ## Metabasing Checklist
-Done? | Location | Section | Thing to Check | Looking For | If Error
-:---: | :---: | ----- | ----- | ----- | ----- |
-:white_large_square:  | API | `/meta`| How many rows are there? | Does it match with expected number of rows from the web app? | Make a comment on the DataHub ticket and send back to parsing
+Location | Section | Thing to Check | Looking For | If Error
+:---: | ----- | ----- | ----- | ----- |
+API | `/meta`| How many rows are there? | Does it match with expected number of rows from the web app? | Make a comment on the DataHub ticket and send back to parsing
 
 - [ ] first thing
 - [ ] second thing
